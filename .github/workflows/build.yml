@@ -3,6 +3,7 @@ name: "Build Dopamine (iPhone12,1 / iOS 27.2.1)"
 on:
   push:
     branches:
+      - main
       - 3.x
       - 'iphone12*'
     paths-ignore:
