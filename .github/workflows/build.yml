@@ -17,6 +17,10 @@ permissions:
   contents: read
 
 jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo probe ok
   build:
     runs-on: xcode-27
     steps:
